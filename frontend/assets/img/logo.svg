@@ -1,0 +1,8 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="8" fill="#0F2742"/>
+  <path d="M16 13H32C34.2091 13 36 14.7909 36 17V35L31.5 32.75L27 35L22.5 32.75L18 35L14 33V15C14 13.8954 14.8954 13 16 13Z" fill="#F97316"/>
+  <path d="M20 20H30" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 25H32" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 30H27" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="60" y="30" fill="#0F2742" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">FiscalFlow</text>
+</svg>

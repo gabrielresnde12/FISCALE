@@ -1,0 +1,14 @@
+{
+  "name": "fiscalflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm --workspace backend start",
+    "dev": "npm --workspace backend run dev",
+    "db:init": "npm --workspace backend run db:init",
+    "check": "node --check backend/server.js && node --check backend/init-db.js && node --check backend/auth/passwords.js && node --check backend/auth/tokens.js && node --check backend/utils/csv.js && node --check frontend/assets/js/app.js"
+  }
+}

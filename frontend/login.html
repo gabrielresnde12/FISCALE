@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FiscalFlow | Login</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body class="login-page" data-page="login">
+    <section class="login-brand">
+      <a class="brand-mark" href="login.html" aria-label="FiscalFlow">
+        <span class="brand-icon"><i data-lucide="receipt-text"></i></span>
+        <span>FiscalFlow</span>
+      </a>
+      <div class="login-copy">
+        <h1>Controle fiscal organizado para empresas que querem sair das planilhas.</h1>
+        <p>Cadastre clientes, acompanhe notas simuladas, visualize impostos estimados e entregue relatorios com aparencia profissional em um unico painel.</p>
+      </div>
+      <div class="login-highlights">
+        <div class="login-highlight"><strong>Notas</strong><span>Status, vencimentos e PDF simulado.</span></div>
+        <div class="login-highlight"><strong>Impostos</strong><span>Estimativas para conferencia contabil.</span></div>
+        <div class="login-highlight"><strong>Relatorios</strong><span>Visao comercial para tomada de decisao.</span></div>
+      </div>
+    </section>
+    <section class="login-panel">
+      <div class="login-card">
+        <h2>Acesse sua conta</h2>
+        <p>Use um usuario de demonstracao para navegar pelo MVP.</p>
+        <form id="loginForm">
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" value="admin@fiscalflow.com" required>
+          </div>
+          <div class="field" style="margin-top:14px;">
+            <label for="senha">Senha</label>
+            <input id="senha" name="senha" type="password" value="123456" required>
+          </div>
+          <button class="btn primary" type="submit" style="width:100%;margin-top:22px;">
+            <i data-lucide="log-in"></i> Entrar
+          </button>
+        </form>
+        <div class="notice" style="margin-top:20px;">
+          <i data-lucide="shield-alert"></i>
+          <div>
+            <strong>Ambiente MVP</strong>
+            <span>Notas e impostos sao simulados para demonstracao e validacao.</span>
+          </div>
+        </div>
+        <div class="demo-users">
+          <button class="demo-user" type="button" data-demo-email="admin@fiscalflow.com">
+            <span><strong>Administrador</strong><span>Controle completo</span></span>
+            <i data-lucide="chevron-right"></i>
+          </button>
+          <button class="demo-user" type="button" data-demo-email="financeiro@fiscalflow.com">
+            <span><strong>Financeiro</strong><span>Notas, clientes e recebimentos</span></span>
+            <i data-lucide="chevron-right"></i>
+          </button>
+          <button class="demo-user" type="button" data-demo-email="contador@fiscalflow.com">
+            <span><strong>Contador</strong><span>Impostos e conferencias</span></span>
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    <div class="toast"></div>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
